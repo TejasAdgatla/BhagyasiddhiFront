@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+build/
+.env
+.env.local
+backend/
+mobile/
+admin_v2/
+.agents/
+.claude/
+.gemini/
+.DS_Store
+*.log
